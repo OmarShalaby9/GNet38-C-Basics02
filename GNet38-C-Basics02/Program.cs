@@ -36,11 +36,19 @@ namespace GNet38_C_Basics02
 
             #region Q4
             //Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".Print the result
-            StringBuilder sb = new StringBuilder();
-            sb.Append("Book List");
-            sb.Append(" - Updated");
-            sb.Replace("Book List", "Library");
-            Console.WriteLine(sb.ToString());
+            //StringBuilder sb = new StringBuilder();
+            //sb.Append("Book List");
+            //sb.Append(" - Updated");
+            //sb.Replace("Book List", "Library");
+            //Console.WriteLine(sb.ToString());
+            #endregion
+
+            #region Q5
+            //Given string title = "Clean Code"; and int pages = 464;, build the sentence "Book: Clean Code, Pages: 464" using the + operator.
+            string title = "Clean Code";
+            int pages = 464;
+            string sentence = "Book: " + title + ", Pages: " + pages;
+            Console.WriteLine(sentence);
             #endregion
         }
     }
