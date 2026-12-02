@@ -1,4 +1,5 @@
 ﻿using System.Drawing;
+using System.Text;
 
 namespace GNet38_C_Basics02
 {
@@ -18,9 +19,18 @@ namespace GNet38_C_Basics02
             #region Q2
             //Declare two separate string variables, both set to the literal "Clean Code".
             //Use ReferenceEquals() to check if they point to the same object in memory.
-            string title1 = "Clean Code";
-            string title2 = "Clean Code";
-            Console.WriteLine(object.ReferenceEquals(title1, title2));
+            //string title1 = "Clean Code";
+            //string title2 = "Clean Code";
+            //Console.WriteLine(object.ReferenceEquals(title1, title2));
+            #endregion
+
+            #region Q3
+            //Create a StringBuilder, Append() the text "Book List",
+            //then Append() " - Updated" onto the same object.Print the final result.
+            StringBuilder sb = new StringBuilder();
+            sb.Append("Book List");
+            sb.Append(" - Updated");
+            Console.WriteLine(sb.ToString());
             #endregion
         }
     }
