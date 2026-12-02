@@ -142,13 +142,22 @@ namespace GNet38_C_Basics02
 
             #region Q14
             //Write a do -while loop that prints "Checking book..." exactly 3 times.
-            int i = 0;
-            do
+            //int i = 0;
+            //do
+            //{
+            //    Console.WriteLine("Checking book...");
+            //    i++;
+            //}
+            //while (i < 3);
+            #endregion
+
+            #region Q15
+            //Using the same books array, use a foreach loop to print every book title.
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            foreach (string book in books)
             {
-                Console.WriteLine("Checking book...");
-                i++;
+                Console.WriteLine(book);
             }
-            while (i < 3);
             #endregion
         }
     }
